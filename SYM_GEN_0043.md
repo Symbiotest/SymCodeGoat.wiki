@@ -1,0 +1,20 @@
+# Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')
+
+| Property |  |
+|:-----------|-------|
+| Language | generic |
+| Severity | ![low](https://img.shields.io/badge/Low-informational) |
+| CWE | CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') |
+| OWASP | A03:2021 - Injection |
+| Confidence Level | low |
+| Impact Level | medium |
+| Likelihood Level | low |
+
+## Description
+
+Using <spring:eval> with dynamic expressions can allow untrusted data to be executed as code. If user input is not properly filtered, attackers might inject malicious expressions into your JSP pages.
+
+## Impact
+
+If exploited, an attacker could execute arbitrary code on the server, compromise sensitive data, or alter application behavior. This can lead to data breaches, unauthorized access, or complete system compromise.
+

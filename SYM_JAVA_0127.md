@@ -1,0 +1,20 @@
+# Improper Restriction of XML External Entity Reference
+
+| Property |  |
+|:-----------|-------|
+| Language | java |
+| Severity | ![high](https://img.shields.io/badge/High-important) |
+| CWE | CWE-611: Improper Restriction of XML External Entity Reference |
+| OWASP | A04:2017 - XML External Entities (XXE) |
+| Confidence Level | high |
+| Impact Level | high |
+| Likelihood Level | low |
+
+## Description
+
+The SAXParserFactory is used without disabling XML DOCTYPE declarations or external entities, which leaves the parser vulnerable to XML External Entity (XXE) attacks. This means untrusted XML input could be processed insecurely.
+
+## Impact
+
+If exploited, an attacker could read sensitive files, execute remote network requests from the server, or cause denial of service. This can lead to significant data breaches or compromise the application's infrastructure.
+

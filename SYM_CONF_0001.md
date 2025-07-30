@@ -1,0 +1,20 @@
+# Cleartext Transmission of Sensitive Information
+
+| Property |  |
+|:-----------|-------|
+| Language | yaml |
+| Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
+| CWE | CWE-319: Cleartext Transmission of Sensitive Information |
+| OWASP | A03:2017 - Sensitive Data Exposure |
+| Confidence Level | medium |
+| Impact Level | medium |
+| Likelihood Level | medium |
+
+## Description
+
+TLS certificate verification is disabled for this service, meaning it will trust any server certificate, even if it's invalid or fake. This makes HTTPS connections vulnerable to interception and tampering.
+
+## Impact
+
+Attackers could perform man-in-the-middle attacks to intercept or alter sensitive data sent between your service and the server. This compromises data confidentiality and integrity, potentially exposing credentials or allowing unauthorized access.
+

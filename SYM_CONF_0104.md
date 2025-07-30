@@ -1,0 +1,20 @@
+# Cleartext Transmission of Sensitive Information
+
+| Property |  |
+|:-----------|-------|
+| Language | hcl |
+| Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
+| CWE | CWE-319: Cleartext Transmission of Sensitive Information |
+| OWASP | A03:2017 - Sensitive Data Exposure |
+| Confidence Level | medium |
+| Impact Level | medium |
+| Likelihood Level | low |
+
+## Description
+
+The storage account is not configured to enforce HTTPS-only traffic, which allows data to be accessed over unencrypted HTTP connections. This exposes sensitive information to potential interception during transmission.
+
+## Impact
+
+Without HTTPS-only enforcement, attackers could intercept or tamper with data sent to and from the storage account over unsecured networks. This can lead to data breaches, unauthorized access, and compromise of confidential information.
+
