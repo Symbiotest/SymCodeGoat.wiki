@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-80: Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) |
+| CWE | [CWE-80: Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)](https://cwe.mitre.org/data/definitions/80.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

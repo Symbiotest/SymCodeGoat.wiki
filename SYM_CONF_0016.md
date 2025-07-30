@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | yaml |
+| Language | ![yaml](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-406: Insufficient Control of Network Message Volume (Network Amplification) |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-406: Insufficient Control of Network Message Volume (Network Amplification)](https://cwe.mitre.org/data/definitions/406.html) |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

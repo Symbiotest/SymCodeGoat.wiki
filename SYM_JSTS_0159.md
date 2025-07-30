@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-310: CWE CATEGORY: Cryptographic Issues |
+| CWE | [CWE-310: CWE CATEGORY: Cryptographic Issues](https://cwe.mitre.org/data/definitions/310.html) |
 | OWASP | A02:2021 - Cryptographic Failures |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

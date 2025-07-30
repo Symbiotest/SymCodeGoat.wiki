@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | csharp |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-706: Use of Incorrectly-Resolved Name or Reference |
+| CWE | [CWE-706: Use of Incorrectly-Resolved Name or Reference](https://cwe.mitre.org/data/definitions/706.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | medium |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

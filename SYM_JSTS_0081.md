@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-601: URL Redirection to Untrusted Site ('Open Redirect') |
+| CWE | [CWE-601: URL Redirection to Untrusted Site ('Open Redirect')](https://cwe.mitre.org/data/definitions/601.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | rust |
+| Language | ![rust](https://img.shields.io/badge/Rust-000?logo=rust&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-328: Use of Weak Hash |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-328: Use of Weak Hash](https://cwe.mitre.org/data/definitions/328.html) |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

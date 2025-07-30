@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | generic |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-1022: Use of Web Link to Untrusted Target with window.opener Access |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| CWE | [CWE-1022: Use of Web Link to Untrusted Target with window.opener Access](https://cwe.mitre.org/data/definitions/1022.html) |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | csharp |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-862: Missing Authorization |
+| CWE | [CWE-862: Missing Authorization](https://cwe.mitre.org/data/definitions/862.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ruby |
+| Language | ![ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-94: Improper Control of Generation of Code ('Code Injection') |
+| CWE | [CWE-94: Improper Control of Generation of Code ('Code Injection')](https://cwe.mitre.org/data/definitions/94.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-522: Insufficiently Protected Credentials |
+| CWE | [CWE-522: Insufficiently Protected Credentials](https://cwe.mitre.org/data/definitions/522.html) |
 | OWASP | A02:2017 - Broken Authentication |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

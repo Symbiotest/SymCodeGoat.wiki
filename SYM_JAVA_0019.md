@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | scala |
+| Language | ![scala](https://img.shields.io/badge/Scala-DC322F?logo=scala&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') |
+| CWE | [CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')](https://cwe.mitre.org/data/definitions/79.html) |
 | OWASP | A07:2017 - Cross-Site Scripting (XSS) |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

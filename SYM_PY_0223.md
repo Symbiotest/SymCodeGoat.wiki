@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-521: Weak Password Requirements |
+| CWE | [CWE-521: Weak Password Requirements](https://cwe.mitre.org/data/definitions/521.html) |
 | OWASP | A07:2021 - Identification and Authentication Failures |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

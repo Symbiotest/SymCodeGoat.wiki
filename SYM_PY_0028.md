@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') |
+| CWE | [CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')](https://cwe.mitre.org/data/definitions/78.html) |
 | OWASP | A01:2017 - Injection |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ruby |
+| Language | ![ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-639: Authorization Bypass Through User-Controlled Key |
+| CWE | [CWE-639: Authorization Bypass Through User-Controlled Key](https://cwe.mitre.org/data/definitions/639.html) |
 | OWASP | A05:2017 - Broken Access Control |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

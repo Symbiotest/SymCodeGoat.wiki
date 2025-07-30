@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | yaml |
+| Language | ![yaml](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-200: Exposure of Sensitive Information to an Unauthorized Actor |
+| CWE | [CWE-200: Exposure of Sensitive Information to an Unauthorized Actor](https://cwe.mitre.org/data/definitions/200.html) |
 | OWASP | A06:2017 - Security Misconfiguration |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

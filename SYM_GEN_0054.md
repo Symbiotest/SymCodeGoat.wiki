@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | generic |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-290: Authentication Bypass by Spoofing |
+| CWE | [CWE-290: Authentication Bypass by Spoofing](https://cwe.mitre.org/data/definitions/290.html) |
 | OWASP | A07:2021 - Identification and Authentication Failures |
-| Confidence Level | medium |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

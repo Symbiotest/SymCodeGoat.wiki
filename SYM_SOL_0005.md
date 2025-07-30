@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-341: Predictable from Observable State |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-341: Predictable from Observable State](https://cwe.mitre.org/data/definitions/341.html) |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

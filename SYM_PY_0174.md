@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-96: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection') |
+| CWE | [CWE-96: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')](https://cwe.mitre.org/data/definitions/96.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | yaml |
+| Language | ![yaml](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-749: Exposed Dangerous Method or Function |
+| CWE | [CWE-749: Exposed Dangerous Method or Function](https://cwe.mitre.org/data/definitions/749.html) |
 | OWASP | A06:2017 - Security Misconfiguration |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

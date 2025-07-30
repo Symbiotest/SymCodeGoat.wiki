@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ocaml |
+| Language | ![ocaml](https://img.shields.io/badge/OCaml-EC6813?logo=ocaml&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-399: Resource Management Errors (4.12) |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| CWE | [CWE-399: Resource Management Errors (4.12)](https://cwe.mitre.org/data/definitions/399412.html) |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

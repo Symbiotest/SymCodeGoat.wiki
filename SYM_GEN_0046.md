@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | generic |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-926: Improper Export of Android Application Components |
+| CWE | [CWE-926: Improper Export of Android Application Components](https://cwe.mitre.org/data/definitions/926.html) |
 | OWASP | A5:2021 Security Misconfiguration |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

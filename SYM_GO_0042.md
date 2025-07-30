@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | go |
+| Language | ![go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-338: Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) |
+| CWE | [CWE-338: Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)](https://cwe.mitre.org/data/definitions/338.html) |
 | OWASP | A02:2021 - Cryptographic Failures |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

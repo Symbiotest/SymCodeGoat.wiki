@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-400: Uncontrolled Resource Consumption |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| CWE | [CWE-400: Uncontrolled Resource Consumption](https://cwe.mitre.org/data/definitions/400.html) |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

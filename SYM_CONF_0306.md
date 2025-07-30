@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | dockerfile |
+| Language | ![dockerfile](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-250: Execution with Unnecessary Privileges |
+| CWE | [CWE-250: Execution with Unnecessary Privileges](https://cwe.mitre.org/data/definitions/250.html) |
 | OWASP | A05:2021 - Security Misconfiguration |
-| Confidence Level | high |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | High |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

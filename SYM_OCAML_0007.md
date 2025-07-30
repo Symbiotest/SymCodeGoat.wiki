@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ocaml |
+| Language | ![ocaml](https://img.shields.io/badge/OCaml-EC6813?logo=ocaml&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-367: Time-of-check Time-of-use (TOCTOU) Race Condition |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| CWE | [CWE-367: Time-of-check Time-of-use (TOCTOU) Race Condition](https://cwe.mitre.org/data/definitions/367.html) |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

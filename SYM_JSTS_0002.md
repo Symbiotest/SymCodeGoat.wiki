@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | typescript |
+| Language | ![typescript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-306: Missing Authentication for Critical Function |
+| CWE | [CWE-306: Missing Authentication for Critical Function](https://cwe.mitre.org/data/definitions/306.html) |
 | OWASP | A07:2021 - Identification and Authentication Failures |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | high |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | High |
 
 ## Description
 

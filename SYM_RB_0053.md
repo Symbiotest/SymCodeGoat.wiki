@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ruby |
+| Language | ![ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-601: URL Redirection to Untrusted Site ('Open Redirect') |
+| CWE | [CWE-601: URL Redirection to Untrusted Site ('Open Redirect')](https://cwe.mitre.org/data/definitions/601.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

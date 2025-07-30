@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | php |
+| Language | ![php](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-98: Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') |
+| CWE | [CWE-98: Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion')](https://cwe.mitre.org/data/definitions/98.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

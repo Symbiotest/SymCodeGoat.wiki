@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | regex |
 | Severity | ![critical](https://img.shields.io/badge/Critical-critical) |
-| CWE | CWE-798: Use of Hard-coded Credentials |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | high |
+| CWE | [CWE-798: Use of Hard-coded Credentials](https://cwe.mitre.org/data/definitions/798.html) |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | High |
 
 ## Description
 

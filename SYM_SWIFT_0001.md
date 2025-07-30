@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | swift |
+| Language | ![swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-311: Missing Encryption of Sensitive Data |
+| CWE | [CWE-311: Missing Encryption of Sensitive Data](https://cwe.mitre.org/data/definitions/311.html) |
 | OWASP | A03:2017 - Sensitive Data Exposure |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

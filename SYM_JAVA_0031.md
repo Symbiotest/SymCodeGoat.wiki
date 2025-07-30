@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | kotlin |
+| Language | ![kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-327: Use of a Broken or Risky Cryptographic Algorithm |
+| CWE | [CWE-327: Use of a Broken or Risky Cryptographic Algorithm](https://cwe.mitre.org/data/definitions/327.html) |
 | OWASP | A03:2017 - Sensitive Data Exposure |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

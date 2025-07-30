@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | go |
+| Language | ![go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-377: Insecure Temporary File |
+| CWE | [CWE-377: Insecure Temporary File](https://cwe.mitre.org/data/definitions/377.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

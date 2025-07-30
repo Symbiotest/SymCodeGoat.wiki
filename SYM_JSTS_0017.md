@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | typescript |
+| Language | ![typescript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') |
+| CWE | [CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')](https://cwe.mitre.org/data/definitions/79.html) |
 | OWASP | A07:2017 - Cross-Site Scripting (XSS) |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

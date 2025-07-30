@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | generic |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-352: Cross-Site Request Forgery (CSRF) |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| CWE | [CWE-352: Cross-Site Request Forgery (CSRF)](https://cwe.mitre.org/data/definitions/352.html) |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

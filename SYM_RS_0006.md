@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | rust |
+| Language | ![rust](https://img.shields.io/badge/Rust-000?logo=rust&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-242: Use of Inherently Dangerous Function |
-| Confidence Level | high |
-| Impact Level | low |
-| Likelihood Level | low |
+| CWE | [CWE-242: Use of Inherently Dangerous Function](https://cwe.mitre.org/data/definitions/242.html) |
+| Confidence Level | High |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

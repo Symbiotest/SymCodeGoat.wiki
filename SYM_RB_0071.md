@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ruby |
+| Language | ![ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-185: Incorrect Regular Expression |
+| CWE | [CWE-185: Incorrect Regular Expression](https://cwe.mitre.org/data/definitions/185.html) |
 | OWASP | A05:2017 - Broken Access Control |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

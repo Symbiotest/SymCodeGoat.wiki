@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-601: URL Redirection to Untrusted Site ('Open Redirect') |
+| CWE | [CWE-601: URL Redirection to Untrusted Site ('Open Redirect')](https://cwe.mitre.org/data/definitions/601.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

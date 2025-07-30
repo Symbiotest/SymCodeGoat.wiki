@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-798: Use of Hard-coded Credentials |
+| CWE | [CWE-798: Use of Hard-coded Credentials](https://cwe.mitre.org/data/definitions/798.html) |
 | OWASP | A07:2021 - Identification and Authentication Failures |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

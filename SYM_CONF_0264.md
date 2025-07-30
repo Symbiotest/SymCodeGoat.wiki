@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | hcl |
+| Language | ![hcl](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-311: Missing Encryption of Sensitive Data |
+| CWE | [CWE-311: Missing Encryption of Sensitive Data](https://cwe.mitre.org/data/definitions/311.html) |
 | OWASP | A03:2017 - Sensitive Data Exposure |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

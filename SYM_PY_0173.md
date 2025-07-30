@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-327: Use of a Broken or Risky Cryptographic Algorithm |
+| CWE | [CWE-327: Use of a Broken or Risky Cryptographic Algorithm](https://cwe.mitre.org/data/definitions/327.html) |
 | OWASP | A02:2021 – Cryptographic Failures |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

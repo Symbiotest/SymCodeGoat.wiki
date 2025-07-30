@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-915: Improperly Controlled Modification of Dynamically-Determined Object Attributes |
+| CWE | [CWE-915: Improperly Controlled Modification of Dynamically-Determined Object Attributes](https://cwe.mitre.org/data/definitions/915.html) |
 | OWASP | A08:2021 - Software and Data Integrity Failures |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | medium |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Medium |
 
 ## Description
 

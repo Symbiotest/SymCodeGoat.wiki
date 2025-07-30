@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ruby |
+| Language | ![ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-276: Incorrect Default Permissions |
+| CWE | [CWE-276: Incorrect Default Permissions](https://cwe.mitre.org/data/definitions/276.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

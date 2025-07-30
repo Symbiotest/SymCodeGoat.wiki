@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | kotlin |
+| Language | ![kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') |
+| CWE | [CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')](https://cwe.mitre.org/data/definitions/78.html) |
 | OWASP | A01:2017 - Injection |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

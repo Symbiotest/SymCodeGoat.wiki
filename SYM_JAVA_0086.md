@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag |
+| CWE | [CWE-1004: Sensitive Cookie Without 'HttpOnly' Flag](https://cwe.mitre.org/data/definitions/1004.html) |
 | OWASP | A05:2021 - Security Misconfiguration |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

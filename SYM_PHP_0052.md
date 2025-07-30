@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | php |
+| Language | ![php](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') |
+| CWE | [CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')](https://cwe.mitre.org/data/definitions/89.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

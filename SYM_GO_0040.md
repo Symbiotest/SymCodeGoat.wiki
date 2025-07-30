@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | go |
+| Language | ![go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-326: Inadequate Encryption Strength |
+| CWE | [CWE-326: Inadequate Encryption Strength](https://cwe.mitre.org/data/definitions/326.html) |
 | OWASP | A03:2017 - Sensitive Data Exposure |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | php |
+| Language | ![php](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-94: Improper Control of Generation of Code ('Code Injection') |
+| CWE | [CWE-94: Improper Control of Generation of Code ('Code Injection')](https://cwe.mitre.org/data/definitions/94.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

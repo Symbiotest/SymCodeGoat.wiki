@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | hcl |
+| Language | ![hcl](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-223: Omission of Security-relevant Information |
+| CWE | [CWE-223: Omission of Security-relevant Information](https://cwe.mitre.org/data/definitions/223.html) |
 | OWASP | A09:2021 - Security Logging and Monitoring Failures |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

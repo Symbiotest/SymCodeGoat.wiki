@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | hcl |
+| Language | ![hcl](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-262: Not Using Password Aging |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-262: Not Using Password Aging](https://cwe.mitre.org/data/definitions/262.html) |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

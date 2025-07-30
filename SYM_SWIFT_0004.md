@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | swift |
+| Language | ![swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| CWE | [CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')](https://cwe.mitre.org/data/definitions/89.html) |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

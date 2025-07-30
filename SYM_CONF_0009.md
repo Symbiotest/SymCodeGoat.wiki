@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | yaml |
+| Language | ![yaml](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-250: Execution with Unnecessary Privileges |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | low |
+| CWE | [CWE-250: Execution with Unnecessary Privileges](https://cwe.mitre.org/data/definitions/250.html) |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

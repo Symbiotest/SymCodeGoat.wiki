@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-682: Incorrect Calculation |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | high |
+| CWE | [CWE-682: Incorrect Calculation](https://cwe.mitre.org/data/definitions/682.html) |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | low |
+| CWE | [CWE-119: Improper Restriction of Operations within the Bounds of a Memory Buffer](https://cwe.mitre.org/data/definitions/119.html) |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

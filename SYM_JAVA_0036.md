@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | kotlin |
+| Language | ![kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-798: Use of Hard-coded Credentials |
+| CWE | [CWE-798: Use of Hard-coded Credentials](https://cwe.mitre.org/data/definitions/798.html) |
 | OWASP | A07:2021 - Identification and Authentication Failures |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

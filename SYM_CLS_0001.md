@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | apex |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-489: Active Debug Code |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-489: Active Debug Code](https://cwe.mitre.org/data/definitions/489.html) |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

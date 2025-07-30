@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | csharp |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-502: Deserialization of Untrusted Data |
+| CWE | [CWE-502: Deserialization of Untrusted Data](https://cwe.mitre.org/data/definitions/502.html) |
 | OWASP | A08:2017 - Insecure Deserialization |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | medium |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

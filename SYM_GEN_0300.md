@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | generic |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-116: Improper Encoding or Escaping of Output |
+| CWE | [CWE-116: Improper Encoding or Escaping of Output](https://cwe.mitre.org/data/definitions/116.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

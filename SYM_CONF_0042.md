@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | json |
+| Language | ![json](https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-427: Uncontrolled Search Path Element |
+| CWE | [CWE-427: Uncontrolled Search Path Element](https://cwe.mitre.org/data/definitions/427.html) |
 | OWASP | A05:2021 - Security Misconfiguration |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

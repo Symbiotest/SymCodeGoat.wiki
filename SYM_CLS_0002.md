@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | apex |
 | Severity | ![critical](https://img.shields.io/badge/Critical-critical) |
-| CWE | CWE-943: Improper Neutralization of Special Elements in Data Query Logic |
+| CWE | [CWE-943: Improper Neutralization of Special Elements in Data Query Logic](https://cwe.mitre.org/data/definitions/943.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | high |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | High |
 
 ## Description
 

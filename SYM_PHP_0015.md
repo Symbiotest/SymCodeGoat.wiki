@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | php |
+| Language | ![php](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-918: Server-Side Request Forgery (SSRF) |
+| CWE | [CWE-918: Server-Side Request Forgery (SSRF)](https://cwe.mitre.org/data/definitions/918.html) |
 | OWASP | A10:2021 - Server-Side Request Forgery (SSRF) |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

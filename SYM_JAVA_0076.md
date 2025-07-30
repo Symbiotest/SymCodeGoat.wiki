@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-297: Improper Validation of Certificate with Host Mismatch |
+| CWE | [CWE-297: Improper Validation of Certificate with Host Mismatch](https://cwe.mitre.org/data/definitions/297.html) |
 | OWASP | A07:2021 - Identification and Authentication Failures |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

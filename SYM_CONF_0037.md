@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | yaml |
+| Language | ![yaml](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff) |
 | Severity | ![critical](https://img.shields.io/badge/Critical-critical) |
-| CWE | CWE-250: Execution with Unnecessary Privileges |
+| CWE | [CWE-250: Execution with Unnecessary Privileges](https://cwe.mitre.org/data/definitions/250.html) |
 | OWASP | A06:2017 - Security Misconfiguration |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | high |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | High |
 
 ## Description
 

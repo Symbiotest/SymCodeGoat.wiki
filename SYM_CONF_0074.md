@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | hcl |
+| Language | ![hcl](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-284: Improper Access Control |
+| CWE | [CWE-284: Improper Access Control](https://cwe.mitre.org/data/definitions/284.html) |
 | OWASP | A05:2017 - Broken Access Control |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

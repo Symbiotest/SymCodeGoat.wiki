@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ruby |
+| Language | ![ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-311: Missing Encryption of Sensitive Data |
+| CWE | [CWE-311: Missing Encryption of Sensitive Data](https://cwe.mitre.org/data/definitions/311.html) |
 | OWASP | A03:2017 - Sensitive Data Exposure |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

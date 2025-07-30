@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-1204: Generation of Weak Initialization Vector (IV) |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | high |
+| CWE | [CWE-1204: Generation of Weak Initialization Vector (IV)](https://cwe.mitre.org/data/definitions/1204.html) |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

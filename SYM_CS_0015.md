@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | csharp |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-209: Generation of Error Message Containing Sensitive Information |
+| CWE | [CWE-209: Generation of Error Message Containing Sensitive Information](https://cwe.mitre.org/data/definitions/209.html) |
 | OWASP | A06:2017 - Security Misconfiguration |
-| Confidence Level | high |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | High |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

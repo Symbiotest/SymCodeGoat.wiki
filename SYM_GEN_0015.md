@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | regex |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-489: Active Debug Code |
+| CWE | [CWE-489: Active Debug Code](https://cwe.mitre.org/data/definitions/489.html) |
 | OWASP | A06:2017 - Security Misconfiguration |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

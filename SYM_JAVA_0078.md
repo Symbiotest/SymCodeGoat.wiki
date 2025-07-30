@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-93: Improper Neutralization of CRLF Sequences ('CRLF Injection') |
+| CWE | [CWE-93: Improper Neutralization of CRLF Sequences ('CRLF Injection')](https://cwe.mitre.org/data/definitions/93.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

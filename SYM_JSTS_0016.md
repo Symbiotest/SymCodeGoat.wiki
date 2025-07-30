@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | typescript |
+| Language | ![typescript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-183: Permissive List of Allowed Inputs |
+| CWE | [CWE-183: Permissive List of Allowed Inputs](https://cwe.mitre.org/data/definitions/183.html) |
 | OWASP | A04:2021 - Insecure Design |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

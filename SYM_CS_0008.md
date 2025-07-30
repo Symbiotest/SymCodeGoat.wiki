@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | csharp |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-548: Exposure of Information Through Directory Listing |
+| CWE | [CWE-548: Exposure of Information Through Directory Listing](https://cwe.mitre.org/data/definitions/548.html) |
 | OWASP | A06:2017 - Security Misconfiguration |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | php |
+| Language | ![php](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') |
+| CWE | [CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')](https://cwe.mitre.org/data/definitions/22.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

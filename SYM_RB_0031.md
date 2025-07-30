@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ruby |
+| Language | ![ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-369: Divide By Zero |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| CWE | [CWE-369: Divide By Zero](https://cwe.mitre.org/data/definitions/369.html) |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | generic |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-16: CWE CATEGORY: Configuration |
+| CWE | [CWE-16: CWE CATEGORY: Configuration](https://cwe.mitre.org/data/definitions/16.html) |
 | OWASP | A06:2017 - Security Misconfiguration |
-| Confidence Level | medium |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

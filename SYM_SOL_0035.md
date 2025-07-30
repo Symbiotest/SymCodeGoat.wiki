@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-347: Improper Verification of Cryptographic Signature |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| CWE | [CWE-347: Improper Verification of Cryptographic Signature](https://cwe.mitre.org/data/definitions/347.html) |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | clojure |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-611: Improper Restriction of XML External Entity Reference |
+| CWE | [CWE-611: Improper Restriction of XML External Entity Reference](https://cwe.mitre.org/data/definitions/611.html) |
 | OWASP | A04:2017 - XML External Entities (XXE) |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

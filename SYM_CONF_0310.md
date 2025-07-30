@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | dockerfile |
+| Language | ![dockerfile](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-862: Missing Authorization |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | medium |
+| CWE | [CWE-862: Missing Authorization](https://cwe.mitre.org/data/definitions/862.html) |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

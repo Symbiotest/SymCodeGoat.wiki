@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ocaml |
+| Language | ![ocaml](https://img.shields.io/badge/OCaml-EC6813?logo=ocaml&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-242: Use of Inherently Dangerous Function (4.12) |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| CWE | [CWE-242: Use of Inherently Dangerous Function (4.12)](https://cwe.mitre.org/data/definitions/242412.html) |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

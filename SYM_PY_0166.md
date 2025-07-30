@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-477: Use of Obsolete Function |
-| Confidence Level | medium |
-| Impact Level | low |
-| Likelihood Level | low |
+| CWE | [CWE-477: Use of Obsolete Function](https://cwe.mitre.org/data/definitions/477.html) |
+| Confidence Level | Medium |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

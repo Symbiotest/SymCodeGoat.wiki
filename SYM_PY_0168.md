@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-942: Permissive Cross-domain Policy with Untrusted Domains |
+| CWE | [CWE-942: Permissive Cross-domain Policy with Untrusted Domains](https://cwe.mitre.org/data/definitions/942.html) |
 | OWASP | A05:2021 - Security Misconfiguration |
-| Confidence Level | medium |
-| Impact Level | low |
-| Likelihood Level | high |
+| Confidence Level | Medium |
+| Impact Level | Low |
+| Likelihood Level | High |
 
 ## Description
 

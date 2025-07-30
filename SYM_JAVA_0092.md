@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-326: Inadequate Encryption Strength |
+| CWE | [CWE-326: Inadequate Encryption Strength](https://cwe.mitre.org/data/definitions/326.html) |
 | OWASP | A03:2017 - Sensitive Data Exposure |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | go |
+| Language | ![go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-300: Channel Accessible by Non-Endpoint |
+| CWE | [CWE-300: Channel Accessible by Non-Endpoint](https://cwe.mitre.org/data/definitions/300.html) |
 | OWASP | A07:2021 - Identification and Authentication Failures |
-| Confidence Level | high |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | High |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | json |
+| Language | ![json](https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-250: Execution with Unnecessary Privileges |
+| CWE | [CWE-250: Execution with Unnecessary Privileges](https://cwe.mitre.org/data/definitions/250.html) |
 | OWASP | A06:2017 - Security Misconfiguration |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | high |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | High |
 
 ## Description
 

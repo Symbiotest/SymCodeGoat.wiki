@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![critical](https://img.shields.io/badge/Critical-critical) |
-| CWE | CWE-682: Incorrect Calculation |
+| CWE | [CWE-682: Incorrect Calculation](https://cwe.mitre.org/data/definitions/682.html) |
 | OWASP | A7:2021 Identification and Authentication Failures |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | high |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | High |
 
 ## Description
 

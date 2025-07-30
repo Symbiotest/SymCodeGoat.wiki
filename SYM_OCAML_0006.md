@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ocaml |
+| Language | ![ocaml](https://img.shields.io/badge/OCaml-EC6813?logo=ocaml&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-502: Deserialization of Untrusted Data |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | medium |
+| CWE | [CWE-502: Deserialization of Untrusted Data](https://cwe.mitre.org/data/definitions/502.html) |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | apex |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-321: Use of Hard-coded Cryptographic Key |
+| CWE | [CWE-321: Use of Hard-coded Cryptographic Key](https://cwe.mitre.org/data/definitions/321.html) |
 | OWASP | A02:2021 - Cryptographic Failures |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-276: Incorrect Default Permissions |
+| CWE | [CWE-276: Incorrect Default Permissions](https://cwe.mitre.org/data/definitions/276.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

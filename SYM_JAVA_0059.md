@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-611: Improper Restriction of XML External Entity Reference |
+| CWE | [CWE-611: Improper Restriction of XML External Entity Reference](https://cwe.mitre.org/data/definitions/611.html) |
 | OWASP | A04:2017 - XML External Entities (XXE) |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

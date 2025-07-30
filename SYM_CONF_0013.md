@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | yaml |
+| Language | ![yaml](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-693: Protection Mechanism Failure |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-693: Protection Mechanism Failure](https://cwe.mitre.org/data/definitions/693.html) |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

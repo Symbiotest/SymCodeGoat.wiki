@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | apex |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-540: Inclusion of Sensitive Information in Source Code |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | low |
+| CWE | [CWE-540: Inclusion of Sensitive Information in Source Code](https://cwe.mitre.org/data/definitions/540.html) |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

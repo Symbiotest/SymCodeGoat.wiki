@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | hcl |
+| Language | ![hcl](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-1390: Weak Authentication |
+| CWE | [CWE-1390: Weak Authentication](https://cwe.mitre.org/data/definitions/1390.html) |
 | OWASP | A07:2021 - Identification and Authentication Failures |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

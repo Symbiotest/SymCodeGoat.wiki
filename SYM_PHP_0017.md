@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | php |
+| Language | ![php](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') |
+| CWE | [CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')](https://cwe.mitre.org/data/definitions/95.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

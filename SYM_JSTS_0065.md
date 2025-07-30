@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-73: External Control of File Name or Path |
+| CWE | [CWE-73: External Control of File Name or Path](https://cwe.mitre.org/data/definitions/73.html) |
 | OWASP | A04:2021 - Insecure Design |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

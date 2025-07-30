@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | json |
+| Language | ![json](https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-264: CWE CATEGORY: Permissions, Privileges, and Access Controls |
+| CWE | [CWE-264: CWE CATEGORY: Permissions, Privileges, and Access Controls](https://cwe.mitre.org/data/definitions/264.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

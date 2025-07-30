@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-284: Improper Access Control |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | medium |
+| CWE | [CWE-284: Improper Access Control](https://cwe.mitre.org/data/definitions/284.html) |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

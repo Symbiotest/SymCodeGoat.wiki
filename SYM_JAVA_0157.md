@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-345: Insufficient Verification of Data Authenticity |
+| CWE | [CWE-345: Insufficient Verification of Data Authenticity](https://cwe.mitre.org/data/definitions/345.html) |
 | OWASP | A08:2021 - Software and Data Integrity Failures |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

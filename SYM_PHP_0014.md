@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | php |
+| Language | ![php](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-190: Integer Overflow or Wraparound |
-| Confidence Level | high |
-| Impact Level | low |
-| Likelihood Level | low |
+| CWE | [CWE-190: Integer Overflow or Wraparound](https://cwe.mitre.org/data/definitions/190.html) |
+| Confidence Level | High |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

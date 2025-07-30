@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | rust |
+| Language | ![rust](https://img.shields.io/badge/Rust-000?logo=rust&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-921: Storage of Sensitive Data in a Mechanism without Access Control |
-| Confidence Level | medium |
-| Impact Level | low |
-| Likelihood Level | low |
+| CWE | [CWE-921: Storage of Sensitive Data in a Mechanism without Access Control](https://cwe.mitre.org/data/definitions/921.html) |
+| Confidence Level | Medium |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

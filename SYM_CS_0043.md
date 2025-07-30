@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | csharp |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-613: Insufficient Session Expiration |
+| CWE | [CWE-613: Insufficient Session Expiration](https://cwe.mitre.org/data/definitions/613.html) |
 | OWASP | A02:2017 - Broken Authentication |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

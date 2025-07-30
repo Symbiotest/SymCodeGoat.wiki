@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | go |
+| Language | ![go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-289: Authentication Bypass by Alternate Name |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-289: Authentication Bypass by Alternate Name](https://cwe.mitre.org/data/definitions/289.html) |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

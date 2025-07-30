@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | go |
+| Language | ![go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-436: Interpretation Conflict |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| CWE | [CWE-436: Interpretation Conflict](https://cwe.mitre.org/data/definitions/436.html) |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

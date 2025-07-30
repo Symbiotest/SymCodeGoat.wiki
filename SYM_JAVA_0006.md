@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | scala |
+| Language | ![scala](https://img.shields.io/badge/Scala-DC322F?logo=scala&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-611: Improper Restriction of XML External Entity Reference |
+| CWE | [CWE-611: Improper Restriction of XML External Entity Reference](https://cwe.mitre.org/data/definitions/611.html) |
 | OWASP | A04:2017 - XML External Entities (XXE) |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

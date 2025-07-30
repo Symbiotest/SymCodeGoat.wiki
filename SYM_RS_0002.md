@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | rust |
+| Language | ![rust](https://img.shields.io/badge/Rust-000?logo=rust&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-295: Improper Certificate Validation |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-295: Improper Certificate Validation](https://cwe.mitre.org/data/definitions/295.html) |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

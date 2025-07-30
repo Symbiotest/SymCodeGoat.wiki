@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | kotlin |
+| Language | ![kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-287: Improper Authentication |
+| CWE | [CWE-287: Improper Authentication](https://cwe.mitre.org/data/definitions/287.html) |
 | OWASP | A02:2017 - Broken Authentication |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

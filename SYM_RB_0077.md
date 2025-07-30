@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ruby |
+| Language | ![ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') |
+| CWE | [CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')](https://cwe.mitre.org/data/definitions/79.html) |
 | OWASP | A07:2017 - Cross-Site Scripting (XSS) |
-| Confidence Level | medium |
-| Impact Level | high |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

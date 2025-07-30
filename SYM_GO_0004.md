@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | go |
+| Language | ![go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-115: Misinterpretation of Input |
-| Confidence Level | medium |
-| Impact Level | low |
-| Likelihood Level | low |
+| CWE | [CWE-115: Misinterpretation of Input](https://cwe.mitre.org/data/definitions/115.html) |
+| Confidence Level | Medium |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

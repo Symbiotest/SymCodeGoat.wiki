@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | bash |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-20: Improper Input Validation |
+| CWE | [CWE-20: Improper Input Validation](https://cwe.mitre.org/data/definitions/20.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

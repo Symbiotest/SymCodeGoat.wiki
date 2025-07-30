@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-323: Reusing a Nonce, Key Pair in Encryption |
+| CWE | [CWE-323: Reusing a Nonce, Key Pair in Encryption](https://cwe.mitre.org/data/definitions/323.html) |
 | OWASP | A02:2021 - Cryptographic Failures |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-915: Improperly Controlled Modification of Dynamically-Determined Object Attributes |
+| CWE | [CWE-915: Improperly Controlled Modification of Dynamically-Determined Object Attributes](https://cwe.mitre.org/data/definitions/915.html) |
 | OWASP | A08:2021 - Software and Data Integrity Failures |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | regex |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-150: Improper Neutralization of Escape, Meta, or Control Sequences |
+| CWE | [CWE-150: Improper Neutralization of Escape, Meta, or Control Sequences](https://cwe.mitre.org/data/definitions/150.html) |
 | OWASP | A07:2017 - Cross-Site Scripting (XSS) |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

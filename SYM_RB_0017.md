@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ruby |
+| Language | ![ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-798: Use of Hard-coded Credentials |
+| CWE | [CWE-798: Use of Hard-coded Credentials](https://cwe.mitre.org/data/definitions/798.html) |
 | OWASP | A07:2021 - Identification and Authentication Failures |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

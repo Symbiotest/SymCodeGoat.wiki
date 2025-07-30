@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-319: Cleartext Transmission of Sensitive Information |
+| CWE | [CWE-319: Cleartext Transmission of Sensitive Information](https://cwe.mitre.org/data/definitions/319.html) |
 | OWASP | A03:2017 - Sensitive Data Exposure |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

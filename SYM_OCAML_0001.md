@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ocaml |
+| Language | ![ocaml](https://img.shields.io/badge/OCaml-EC6813?logo=ocaml&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-78: OS Command Injection |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | medium |
+| CWE | [CWE-78: OS Command Injection](https://cwe.mitre.org/data/definitions/78.html) |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | scala |
+| Language | ![scala](https://img.shields.io/badge/Scala-DC322F?logo=scala&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-780: Use of RSA Algorithm without OAEP |
+| CWE | [CWE-780: Use of RSA Algorithm without OAEP](https://cwe.mitre.org/data/definitions/780.html) |
 | OWASP | A02:2021 - Cryptographic Failures |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-327: Use of a Broken or Risky Cryptographic Algorithm |
+| CWE | [CWE-327: Use of a Broken or Risky Cryptographic Algorithm](https://cwe.mitre.org/data/definitions/327.html) |
 | OWASP | A03:2017 - Sensitive Data Exposure |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | yaml |
+| Language | ![yaml](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-287: Improper Authentication |
+| CWE | [CWE-287: Improper Authentication](https://cwe.mitre.org/data/definitions/287.html) |
 | OWASP | A04:2021 Insecure Design |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | medium |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

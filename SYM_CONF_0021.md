@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | yaml |
+| Language | ![yaml](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff) |
 | Severity | ![critical](https://img.shields.io/badge/Critical-critical) |
-| CWE | CWE-94: Improper Control of Generation of Code ('Code Injection') |
+| CWE | [CWE-94: Improper Control of Generation of Code ('Code Injection')](https://cwe.mitre.org/data/definitions/94.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | high |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | High |
 
 ## Description
 

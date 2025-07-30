@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | generic |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-489: Active Debug Code |
+| CWE | [CWE-489: Active Debug Code](https://cwe.mitre.org/data/definitions/489.html) |
 | OWASP | A05:2021 - Security Misconfiguration |
-| Confidence Level | medium |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Medium |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

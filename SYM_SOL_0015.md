@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-191: Integer Underflow (Wrap or Wraparound) |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | medium |
+| CWE | [CWE-191: Integer Underflow (Wrap or Wraparound)](https://cwe.mitre.org/data/definitions/191.html) |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

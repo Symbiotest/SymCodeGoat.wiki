@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-501: Trust Boundary Violation |
+| CWE | [CWE-501: Trust Boundary Violation](https://cwe.mitre.org/data/definitions/501.html) |
 | OWASP | A04:2021 - Insecure Design |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-841: Improper Enforcement of Behavioral Workflow |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | low |
+| CWE | [CWE-841: Improper Enforcement of Behavioral Workflow](https://cwe.mitre.org/data/definitions/841.html) |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

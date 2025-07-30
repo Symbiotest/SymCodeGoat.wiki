@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | javascript |
+| Language | ![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-134: Use of Externally-Controlled Format String |
+| CWE | [CWE-134: Use of Externally-Controlled Format String](https://cwe.mitre.org/data/definitions/134.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | medium |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Medium |
 
 ## Description
 

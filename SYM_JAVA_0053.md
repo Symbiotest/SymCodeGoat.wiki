@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-269: Improper Privilege Management |
+| CWE | [CWE-269: Improper Privilege Management](https://cwe.mitre.org/data/definitions/269.html) |
 | OWASP | A04:2021 - Insecure Design |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection') |
+| CWE | [CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection')](https://cwe.mitre.org/data/definitions/470.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

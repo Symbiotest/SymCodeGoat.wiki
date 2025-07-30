@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![critical](https://img.shields.io/badge/Critical-critical) |
-| CWE | CWE-688: Function Call With Incorrect Variable or Reference as Argument |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | high |
+| CWE | [CWE-688: Function Call With Incorrect Variable or Reference as Argument](https://cwe.mitre.org/data/definitions/688.html) |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | High |
 
 ## Description
 

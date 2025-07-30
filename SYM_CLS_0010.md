@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | apex |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-284: Improper Access Control |
+| CWE | [CWE-284: Improper Access Control](https://cwe.mitre.org/data/definitions/284.html) |
 | OWASP | A04:2021 - Insecure Design |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

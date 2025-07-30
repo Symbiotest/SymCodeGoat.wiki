@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | csharp |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-310: CWE CATEGORY: Cryptographic Issues |
+| CWE | [CWE-310: CWE CATEGORY: Cryptographic Issues](https://cwe.mitre.org/data/definitions/310.html) |
 | OWASP | A02:2021 - Cryptographic Failures |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

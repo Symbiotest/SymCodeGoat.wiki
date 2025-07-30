@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-643: Improper Neutralization of Data within XPath Expressions ('XPath Injection') |
+| CWE | [CWE-643: Improper Neutralization of Data within XPath Expressions ('XPath Injection')](https://cwe.mitre.org/data/definitions/643.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

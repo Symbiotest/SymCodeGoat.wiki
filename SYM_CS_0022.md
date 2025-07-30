@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | csharp |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-125: Out-of-bounds Read |
+| CWE | [CWE-125: Out-of-bounds Read](https://cwe.mitre.org/data/definitions/125.html) |
 | OWASP | A04:2021 - Insecure Design |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

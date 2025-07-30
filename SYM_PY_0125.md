@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | python |
+| Language | ![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-134: Use of Externally-Controlled Format String |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-134: Use of Externally-Controlled Format String](https://cwe.mitre.org/data/definitions/134.html) |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

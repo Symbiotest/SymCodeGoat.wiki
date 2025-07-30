@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | terraform |
+| Language | ![terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-320: CWE CATEGORY: Key Management Errors |
+| CWE | [CWE-320: CWE CATEGORY: Key Management Errors](https://cwe.mitre.org/data/definitions/320.html) |
 | OWASP | A2:2021 Cryptographic Failures |
-| Confidence Level | low |
-| Impact Level | low |
-| Likelihood Level | medium |
+| Confidence Level | Low |
+| Impact Level | Low |
+| Likelihood Level | Medium |
 
 ## Description
 

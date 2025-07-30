@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | swift |
+| Language | ![swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-272: Least Privilege Violation |
-| Confidence Level | high |
-| Impact Level | low |
-| Likelihood Level | low |
+| CWE | [CWE-272: Least Privilege Violation](https://cwe.mitre.org/data/definitions/272.html) |
+| Confidence Level | High |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 

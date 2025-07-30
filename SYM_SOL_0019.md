@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-787: Out-of-bounds Write |
-| Confidence Level | high |
-| Impact Level | high |
-| Likelihood Level | medium |
+| CWE | [CWE-787: Out-of-bounds Write](https://cwe.mitre.org/data/definitions/787.html) |
+| Confidence Level | High |
+| Impact Level | High |
+| Likelihood Level | Medium |
 
 ## Description
 

@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | php |
+| Language | ![php](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff) |
 | Severity | ![low](https://img.shields.io/badge/Low-informational) |
-| CWE | CWE-676: Use of Potentially Dangerous Function |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | low |
+| CWE | [CWE-676: Use of Potentially Dangerous Function](https://cwe.mitre.org/data/definitions/676.html) |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Low |
 
 ## Description
 

@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | apex |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-863: Incorrect Authorization |
+| CWE | [CWE-863: Incorrect Authorization](https://cwe.mitre.org/data/definitions/863.html) |
 | OWASP | A01:2021 - Broken Access Control |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | low |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | Low |
 
 ## Description
 

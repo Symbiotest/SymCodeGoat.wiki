@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | php |
+| Language | ![php](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-601: URL Redirection to Untrusted Site ('Open Redirect') |
+| CWE | [CWE-601: URL Redirection to Untrusted Site ('Open Redirect')](https://cwe.mitre.org/data/definitions/601.html) |
 | OWASP | A05:2017 - Broken Access Control |
-| Confidence Level | medium |
-| Impact Level | low |
-| Likelihood Level | medium |
+| Confidence Level | Medium |
+| Impact Level | Low |
+| Likelihood Level | Medium |
 
 ## Description
 

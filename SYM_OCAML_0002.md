@@ -2,12 +2,12 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | ocaml |
+| Language | ![ocaml](https://img.shields.io/badge/OCaml-EC6813?logo=ocaml&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-328: Use of Weak Hash (4.12) |
-| Confidence Level | low |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| CWE | [CWE-328: Use of Weak Hash (4.12)](https://cwe.mitre.org/data/definitions/328412.html) |
+| Confidence Level | Low |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

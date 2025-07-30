@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | csharp |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-338: Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) |
+| CWE | [CWE-338: Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)](https://cwe.mitre.org/data/definitions/338.html) |
 | OWASP | A02:2021 - Cryptographic Failures |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

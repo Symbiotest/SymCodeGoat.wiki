@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | terraform |
+| Language | ![terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff) |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-77: Improper Neutralization of Special Elements used in a Command ('Command Injection') |
+| CWE | [CWE-77: Improper Neutralization of Special Elements used in a Command ('Command Injection')](https://cwe.mitre.org/data/definitions/77.html) |
 | OWASP | A03:2021 - Injection |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

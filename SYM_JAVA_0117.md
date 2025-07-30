@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-329: Generation of Predictable IV with CBC Mode |
+| CWE | [CWE-329: Generation of Predictable IV with CBC Mode](https://cwe.mitre.org/data/definitions/329.html) |
 | OWASP | A02:2021 - Cryptographic Failures |
-| Confidence Level | high |
-| Impact Level | medium |
-| Likelihood Level | medium |
+| Confidence Level | High |
+| Impact Level | Medium |
+| Likelihood Level | Medium |
 
 ## Description
 

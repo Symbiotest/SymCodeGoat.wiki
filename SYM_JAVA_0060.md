@@ -4,11 +4,11 @@
 |:-----------|-------|
 | Language | java |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') |
+| CWE | [CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')](https://cwe.mitre.org/data/definitions/22.html) |
 | OWASP | A05:2017 - Broken Access Control |
-| Confidence Level | medium |
-| Impact Level | medium |
-| Likelihood Level | high |
+| Confidence Level | Medium |
+| Impact Level | Medium |
+| Likelihood Level | High |
 
 ## Description
 

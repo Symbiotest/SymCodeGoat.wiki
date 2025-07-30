@@ -4,10 +4,10 @@
 |:-----------|-------|
 | Language | solidity |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
-| CWE | CWE-20: Improper Input Validation |
-| Confidence Level | low |
-| Impact Level | high |
-| Likelihood Level | high |
+| CWE | [CWE-20: Improper Input Validation](https://cwe.mitre.org/data/definitions/20.html) |
+| Confidence Level | Low |
+| Impact Level | High |
+| Likelihood Level | High |
 
 ## Description
 

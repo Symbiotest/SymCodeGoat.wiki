@@ -2,13 +2,13 @@
 
 | Property |  |
 |:-----------|-------|
-| Language | html |
+| Language | ![html](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff) |
 | Severity | ![medium](https://img.shields.io/badge/Medium-yellow) |
-| CWE | CWE-319: Cleartext Transmission of Sensitive Information |
+| CWE | [CWE-319: Cleartext Transmission of Sensitive Information](https://cwe.mitre.org/data/definitions/319.html) |
 | OWASP | A03:2017 - Sensitive Data Exposure |
-| Confidence Level | high |
-| Impact Level | low |
-| Likelihood Level | low |
+| Confidence Level | High |
+| Impact Level | Low |
+| Likelihood Level | Low |
 
 ## Description
 
