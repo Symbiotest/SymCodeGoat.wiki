@@ -1,7 +1,5 @@
 # A MSK cluster allows unencrypted data in transit.
 
-|  |  |
-|-----------|-------|
 | Language | terraform |
 | Severity | ![high](https://img.shields.io/badge/High-important) |
 | Service | msk |
